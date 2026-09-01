@@ -1,0 +1,156 @@
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                        <p class="text-muted mb-0">Showing <strong class="text-dark">12</strong> batches matching your criteria</p>
+                        <select class="form-select form-control-premium w-auto text-muted">
+                            <option>Sort by: Newest</option>
+                            <option>Sort by: Available Seats</option>
+                            <option>Sort by: Subject A-Z</option>
+                        </select>
+                    </div>
+
+                    <!-- Batch Item 1 -->
+                    <div class="batch-card">
+                        <div class="row align-items-center g-4">
+                            <div class="col-md-3 text-center border-md-end">
+                                <div class="badge bg-primary text-white px-3 py-2 rounded-pill fw-bold mb-2">Batch M-101</div>
+                                <h5 class="fw-bold mb-0 text-dark">AP Calculus</h5>
+                                <small class="text-muted">High School (9-12)</small>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="row g-3">
+                                    <div class="col-sm-6">
+                                        <div class="d-flex align-items-center gap-2 text-muted mb-1">
+                                            <i data-lucide="user" style="width:16px;"></i> <span>Tutor</span>
+                                        </div>
+                                        <p class="fw-medium mb-0">Dr. Sarah Jenkins</p>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <div class="d-flex align-items-center gap-2 text-muted mb-1">
+                                            <i data-lucide="clock" style="width:16px;"></i> <span>Duration</span>
+                                        </div>
+                                        <p class="fw-medium mb-0">1.5 Hours / Class</p>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <div class="d-flex align-items-center gap-2 text-muted mb-1">
+                                            <i data-lucide="calendar" style="width:16px;"></i> <span>Days</span>
+                                        </div>
+                                        <p class="fw-medium mb-0">Mon, Wed, Fri</p>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <div class="d-flex align-items-center gap-2 text-muted mb-1">
+                                            <i data-lucide="sun" style="width:16px;"></i> <span>Timing</span>
+                                        </div>
+                                        <p class="fw-medium mb-0">4:00 PM - 5:30 PM (Evening)</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-3 text-md-end text-center">
+                                <div class="mb-3">
+                                    <span class="fs-5 fw-bold text-success">3 Seats Left</span>
+                                    <div class="progress-premium mt-2 success">
+                                        <div class="progress-bar" style="width: 70%"></div>
+                                    </div>
+                                    <small class="text-muted d-block mt-1">7 / 10 Enrolled</small>
+                                </div>
+                                <a href="admissions.html?batch=M-101" class="btn btn-outline-custom rounded-pill w-100">Enroll Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Batch Item 2 -->
+                    <div class="batch-card">
+                        <div class="row align-items-center g-4">
+                            <div class="col-md-3 text-center border-md-end">
+                                <div class="badge bg-secondary text-white px-3 py-2 rounded-pill fw-bold mb-2">Batch S-204</div>
+                                <h5 class="fw-bold mb-0 text-dark">Gen. Science</h5>
+                                <small class="text-muted">Middle School (6-8)</small>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="row g-3">
+                                    <div class="col-sm-6">
+                                        <div class="d-flex align-items-center gap-2 text-muted mb-1">
+                                            <i data-lucide="user" style="width:16px;"></i> <span>Tutor</span>
+                                        </div>
+                                        <p class="fw-medium mb-0">Mark Thompson</p>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <div class="d-flex align-items-center gap-2 text-muted mb-1">
+                                            <i data-lucide="clock" style="width:16px;"></i> <span>Duration</span>
+                                        </div>
+                                        <p class="fw-medium mb-0">1 Hour / Class</p>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <div class="d-flex align-items-center gap-2 text-muted mb-1">
+                                            <i data-lucide="calendar" style="width:16px;"></i> <span>Days</span>
+                                        </div>
+                                        <p class="fw-medium mb-0">Tue, Thu</p>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <div class="d-flex align-items-center gap-2 text-muted mb-1">
+                                            <i data-lucide="sun" style="width:16px;"></i> <span>Timing</span>
+                                        </div>
+                                        <p class="fw-medium mb-0">9:00 AM - 10:00 AM (Morning)</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-3 text-md-end text-center">
+                                <div class="mb-3">
+                                    <span class="fs-5 fw-bold text-danger">Full Batch</span>
+                                    <div class="progress-premium mt-2">
+                                        <div class="progress-bar bg-danger" style="width: 100%"></div>
+                                    </div>
+                                    <small class="text-muted d-block mt-1">10 / 10 Enrolled</small>
+                                </div>
+                                <button class="btn btn-light rounded-pill w-100 border text-muted" disabled>Join Waitlist</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Batch Item 3 -->
+                    <div class="batch-card">
+                        <div class="row align-items-center g-4">
+                            <div class="col-md-3 text-center border-md-end">
+                                <div class="badge bg-accent text-white px-3 py-2 rounded-pill fw-bold mb-2">Batch E-052</div>
+                                <h5 class="fw-bold mb-0 text-dark">Creative Writing</h5>
+                                <small class="text-muted">Primary (1-5)</small>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="row g-3">
+                                    <div class="col-sm-6">
+                                        <div class="d-flex align-items-center gap-2 text-muted mb-1">
+                                            <i data-lucide="user" style="width:16px;"></i> <span>Tutor</span>
+                                        </div>
+                                        <p class="fw-medium mb-0">Elena Rodriguez</p>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <div class="d-flex align-items-center gap-2 text-muted mb-1">
+                                            <i data-lucide="clock" style="width:16px;"></i> <span>Duration</span>
+                                        </div>
+                                        <p class="fw-medium mb-0">1 Hour / Class</p>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <div class="d-flex align-items-center gap-2 text-muted mb-1">
+                                            <i data-lucide="calendar" style="width:16px;"></i> <span>Days</span>
+                                        </div>
+                                        <p class="fw-medium mb-0">Saturday, Sunday</p>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <div class="d-flex align-items-center gap-2 text-muted mb-1">
+                                            <i data-lucide="sun" style="width:16px;"></i> <span>Timing</span>
+                                        </div>
+                                        <p class="fw-medium mb-0">10:00 AM - 11:00 AM (Morning)</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-3 text-md-end text-center">
+                                <div class="mb-3">
+                                    <span class="fs-5 fw-bold text-success">5 Seats Left</span>
+                                    <div class="progress-premium mt-2 success">
+                                        <div class="progress-bar" style="width: 50%"></div>
+                                    </div>
+                                    <small class="text-muted d-block mt-1">5 / 10 Enrolled</small>
+                                </div>
+                                <a href="admissions.html?batch=E-052" class="btn btn-outline-custom rounded-pill w-100">Enroll Now</a>
+                            </div>
+                        </div>
+                    </div>
+

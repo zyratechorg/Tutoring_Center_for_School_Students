@@ -246,7 +246,7 @@ a:hover {
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--bp-border);
-  padding: 1rem 0;
+  padding: 0.5rem 0;
   transition: var(--bp-transition);
 }
 
@@ -259,7 +259,7 @@ a:hover {
 }
 
 .navbar-premium.scrolled {
-  padding: 0.75rem 0;
+  padding: 0.25rem 0;
   box-shadow: 0 4px 20px rgba(0,0,0,0.05);
 }
 
@@ -1003,4 +1003,27 @@ select.form-control-premium:focus,
 [data-theme="dark"] .input-group-text svg {
   color: var(--bp-text) !important;
   stroke: var(--bp-text) !important;
+}
+
+/* Dark Mode Fixes */
+[data-theme="dark"] ::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+}
+
+[data-theme="dark"] img[alt="Apple"] {
+    filter: invert(1);
+}
+
+/* Global Typography Hierarchy Overrides */
+h1, h2, .display-1, .display-2, .display-3, .display-4, .display-5, .display-6, .section-title {
+    font-weight: 600 !important;
+}
+
+h3, h4, h5, h6 {
+    font-weight: 500 !important;
+}
+
+/* Redefine Bootstrap utility classes to cap at 600 */
+.fw-bold, .fw-bolder, b, strong {
+    font-weight: 600 !important;
 }

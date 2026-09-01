@@ -27,33 +27,37 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // Theme Toggle Logic
-    const themeToggle = document.getElementById('themeToggle');
-    if (themeToggle) {
+    const themeToggles = document.querySelectorAll('#themeToggle, .dark-mode-toggle');
+    if (themeToggles.length > 0) {
         const currentTheme = localStorage.getItem('theme') || 'light';
         document.documentElement.setAttribute('data-theme', currentTheme);
         updateDashboardThemeIcon(currentTheme);
 
-        themeToggle.addEventListener('click', () => {
-            let theme = document.documentElement.getAttribute('data-theme');
-            theme = theme === 'dark' ? 'light' : 'dark';
-            document.documentElement.setAttribute('data-theme', theme);
-            localStorage.setItem('theme', theme);
-            updateDashboardThemeIcon(theme);
-            
-            // Re-render chart if it exists to match theme
-            if (window.progressChartInstance) {
-                updateChartTheme(theme);
-            }
+        themeToggles.forEach(toggle => {
+            toggle.addEventListener('click', () => {
+                let theme = document.documentElement.getAttribute('data-theme');
+                theme = theme === 'dark' ? 'light' : 'dark';
+                document.documentElement.setAttribute('data-theme', theme);
+                localStorage.setItem('theme', theme);
+                updateDashboardThemeIcon(theme);
+                
+                // Re-render chart if it exists to match theme
+                if (window.progressChartInstance) {
+                    updateChartTheme(theme);
+                }
+            });
         });
     }
 
     function updateDashboardThemeIcon(theme) {
-        if (!themeToggle) return;
-        if (theme === 'dark') {
-            themeToggle.innerHTML = '<i data-lucide="moon"></i>';
-        } else {
-            themeToggle.innerHTML = '<i data-lucide="sun"></i>';
-        }
+        if (themeToggles.length === 0) return;
+        themeToggles.forEach(toggle => {
+            if (theme === 'dark') {
+                toggle.innerHTML = '<i data-lucide="moon"></i>';
+            } else {
+                toggle.innerHTML = '<i data-lucide="sun"></i>';
+            }
+        });
         if (typeof lucide !== 'undefined') {
             lucide.createIcons();
         }
